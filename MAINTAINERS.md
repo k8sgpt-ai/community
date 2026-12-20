@@ -2,7 +2,7 @@
 
 The single source of truth for k8sgpt maintainers is [MAINTAINERS.md in k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt/blob/main/MAINTAINERS.md). This file mirrors that list for the organization.
 
-Active maintainers are Alex Jones (@AlexsJones) and Anais Urlichs (@AnaisUrlichs).
+Active maintainers are Alex Jones (@AlexsJones), Anais Urlichs (@AnaisUrlichs) and CJstate (@CJstate).
 
 ## Active maintainers
 
@@ -10,6 +10,7 @@ Active maintainers are Alex Jones (@AlexsJones) and Anais Urlichs (@AnaisUrlichs
 |---------------|---------------|
 | Alex Jones    | @AlexsJones   |
 | Anais Urlichs | @AnaisUrlichs |
+| CJstate       | @CJstate      |
 
 ## Emeritus maintainers
 
